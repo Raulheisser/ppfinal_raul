@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adicionar Comentário - Nutrilab</title>
+  <link rel="stylesheet" href="receita-detalhada.css">
+</head>
+<body>
+  <header class="top-menu">
+    <nav>
+      <a href="inicial.html" class="menu-btn">Inicial</a>
+      <a href="principal.html" class="menu-btn">Principal</a>
+      <a href="receitas.html" class="menu-btn">Receitas</a>
+      <a href="adicionar-receita.html" class="menu-btn">Adicionar Receita</a>
+      <a href="cadastrousu.html" class="menu-btn">Cadastro</a>
+      <a href="login.html" class="menu-btn">Login</a>
+      <a href="gerenciar-usuarios.html" class="menu-btn">Usuários</a>
+      <a href="chat.html" class="menu-btn">Chat</a>
+      <a href="receita-detalhada.html" class="menu-btn">Comentários</a>
+    </nav>
+  </header>
+ 
+  <div class="container">
+    <h1 id="receita-titulo">Adicionar Comentário</h1>
+ 
+    <div class="comentarios-section">
+      <h2>Comentários das pessoas</h2>
+      <div class="comentarios-lista" id="comentarios-lista">
+        <!-- Comentários serão carregados aqui -->
+        <p class="aviso-comentarios">Nenhum comentário ainda. Seja o primeiro a comentar!</p>
+      </div>
+     
+      <div class="adicionar-comentario">
+        <h3>Adicionar Comentário</h3>
+        <textarea id="novo-comentario" placeholder="Escreva seu comentário aqui..." rows="4"></textarea>
+        <input type="text" id="nome-usuario" placeholder="Seu nome" maxlength="50">
+        <button onclick="adicionarComentario()">Enviar Comentário</button>
+      </div>
+    </div>
+  </div>
+ 
+  <script src="receita-detalhada.js"></script>
+</body>
+</html>

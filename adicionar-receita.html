@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nutrilab - Adicionar Receita</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="top-menu">
+    <nav>
+      <a href="inicial.html" class="menu-btn">Inicial</a>
+      <a href="principal.html" class="menu-btn">Principal</a>
+      <a href="receitas.html" class="menu-btn">Receitas</a>
+      <a href="adicionar-receita.html" class="menu-btn">Adicionar Receita</a>
+      <a href="cadastrousu.html" class="menu-btn">Cadastro</a>
+      <a href="login.html" class="menu-btn">Login</a>
+      <a href="gerenciar-usuarios.html" class="menu-btn">Usuários</a>
+      <a href="receita-detalhada.html" class="menu-btn">Detalhadas</a>
+      <a href="chat.html" class="menu-btn">Chat</a>
+    </nav>
+  </header>
+
+  <main class="main">
+    <h1>Adicionar Nova Receita</h1>
+
+    <form id="form-receita" class="form-receita">
+      <div class="form-group">
+        <label for="titulo">Título da Receita:</label>
+        <input type="text" id="titulo" name="titulo" required>
+      </div>
+
+      <div class="form-group">
+        <label for="nutriente">Categoria:</label>
+        <select id="nutriente" name="nutriente" required>
+          <option value="">Selecione uma categoria</option>
+          <option value="proteina">Proteína</option>
+          <option value="carbo">Carboidrato</option>
+          <option value="gordura">Gordura</option>
+          <option value="vegetais">Vegetais</option>
+          <option value="frutas">Frutas</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="imagem">URL da Imagem:</label>
+        <input type="url" id="imagem" name="imagem" placeholder="https://exemplo.com/imagem.jpg">
+      </div>
+
+      <div class="form-group">
+        <label for="ingredientes">Ingredientes (um por linha):</label>
+        <textarea id="ingredientes" name="ingredientes" rows="6" placeholder="500g de peito de frango&#10;2 abobrinhas médias&#10;1 pimentão vermelho" required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="preparo">Modo de Preparo:</label>
+        <textarea id="preparo" name="preparo" rows="6" placeholder="Descreva o passo a passo do preparo da receita..." required></textarea>
+      </div>
+
+      <button type="submit" class="btn-submit">Adicionar Receita</button>
+    </form>
+
+    <div id="mensagem" class="mensagem hidden"></div>
+  </main>
+
+  <footer class="footer">
+    <p class="subtitle">Qualquer dúvida entre em nossas redes sociais</p>
+    <div class="social-icons">
+      <a href="https://facebook.com" target="_blank">
+        <img src="./assets/facebook.png" alt="Facebook" />
+      </a>
+      <a href="https://instagram.com" target="_blank">
+        <img src="./assets/instagram.png" alt="Instagram" />
+      </a>
+      <a href="https://wa.me/5521999999999" target="_blank">
+        <img src="./assets/whatsapp.png" alt="WhatsApp" />
+      </a>
+    </div>
+  </footer>
+
+  <script src="adicionar-receita.js"></script>
+</body>
+</html>
+

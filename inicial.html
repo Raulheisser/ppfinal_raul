@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nutrilab - Inicial</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="top-menu">
+    <nav>
+      <a href="inicial.html" class="menu-btn">Inicial</a>
+      <a href="principal.html" class="menu-btn">Principal</a>
+      <a href="receitas.html" class="menu-btn">Receitas</a>
+      <a href="adicionar-receita.html" class="menu-btn">Adicionar Receita</a>
+      <a href="cadastrousu.html" class="menu-btn">Cadastro</a>
+      <a href="login.html" class="menu-btn">Login</a>
+      <a href="gerenciar-usuarios.html" class="menu-btn">Usuários</a>
+      <a href="receita-detalhada.html" class="menu-btn">Detalhadas</a>
+      <a href="chat.html" class="menu-btn">Chat</a>
+    </nav>
+  </header>
+
+
+  <main class="main">
+    <h1><span>Bem-vindo ao app</span><br /><strong>Nutrilab</strong></h1>
+
+    <div class="icons">
+      <button class="nutriente-btn" data-nutriente="proteina">
+        <img src="./assets/prot.png" alt="Proteínas" />
+        <span>Proteína</span>
+      </button>
+      <button class="nutriente-btn" data-nutriente="carbo">
+        <img src="./assets/carbo.png" alt="Carboidratos" />
+        <span>Carboidrato</span>
+      </button>
+      <div class="central">
+        <img src="./assets/prato.png" alt="Prato balanceado" />
+      </div>
+      <button class="nutriente-btn" data-nutriente="vegetais">
+        <img src="./assets/vegetais.png" alt="Vegetais" />
+        <span>Vegetais</span>
+      </button>
+      <button class="nutriente-btn" data-nutriente="frutas">
+        <img src="./assets/frutas.png" alt="Frutas" />
+        <span>Frutas</span>
+      </button>
+    </div>
+
+    <!-- Caixa de resumo -->
+    <div id="resumo-box" class="hidden">
+      <h3 id="resumo-titulo"></h3>
+      <p id="resumo-conteudo"></p>
+      <button id="btn-fechar-resumo">Fechar</button>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p class="subtitle">Qualquer dúvida entre em nossas redes sociais</p>
+    <div class="social-icons">
+      <a href="https://facebook.com" target="_blank">
+        <img src="./assets/facebook.png" alt="Facebook" />
+      </a>
+      <a href="https://instagram.com" target="_blank">
+        <img src="./assets/instagram.png" alt="Instagram" />
+      </a>
+      <a href="https://wa.me/5521999999999" target="_blank">
+        <img src="./assets/whatsapp.png" alt="WhatsApp" />
+      </a>
+    </div>
+  </footer>
+
+  <script src="inicial.js"></script>
+</body>
+</html>

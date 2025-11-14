@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Chat Nutrilab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top-menu">
+    <nav>
+      <a href="inicial.html" class="menu-btn">Inicial</a>
+      <a href="principal.html" class="menu-btn">Principal</a>
+      <a href="receitas.html" class="menu-btn">Receitas</a>
+      <a href="adicionar-receita.html" class="menu-btn">Adicionar Receita</a>
+      <a href="cadastrousu.html" class="menu-btn">Cadastro</a>
+      <a href="login.html" class="menu-btn">Login</a>
+      <a href="gerenciar-usuarios.html" class="menu-btn">Usuários</a>
+      <a href="receita-detalhada.html" class="menu-btn">Detalhadas</a>
+      <a href="chat.html" class="menu-btn">Chat</a>
+    </nav>
+  </header>
+    
+  <header class="chat-header">
+    <img src="user.jpg" alt="User" class="avatar">
+    <div>
+      <h2>User</h2>
+      <p>Descrição do user</p>
+    </div>
+    <img src="phone-icon.png" class="call-icon" alt="Chamada">
+  </header>
+
+  <main class="chat">
+    <div class="message bot">
+      <p>Olá! Bem-vindo ao Nutrilab! 🌟</p>
+      <p>Como posso ajudá-lo hoje? Escolha uma das opções abaixo:</p>
+    </div>
+    
+    <div class="opcoes-menu" id="opcoes-menu">
+      <button class="opcao-btn" onclick="escolherOpcao(1)">1. Informações sobre receitas</button>
+      <button class="opcao-btn" onclick="escolherOpcao(2)">2. Dicas nutricionais</button>
+      <button class="opcao-btn" onclick="escolherOpcao(3)">3. Como usar o site</button>
+      <button class="opcao-btn" onclick="escolherOpcao(4)">4. Contato com nutricionista</button>
+      <button class="opcao-btn" onclick="escolherOpcao(5)">5. Outras dúvidas</button>
+    </div>
+  </main>
+
+  <footer class="chat-footer">
+    <input type="text" placeholder="Digite sua mensagem" id="messageInput">
+    <button onclick="sendMessage()">📩</button>
+  </footer>
+
+  <script src="chat.js"></script>
+</body>
+</html>

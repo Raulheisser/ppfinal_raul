@@ -1,0 +1,212 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  /* Mantendo o estilo de fundo verde gradiente */
+  background: linear-gradient(135deg, #4CAF50 0%, #388E3C 100%);
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ========================================
+   ESTILOS DO NAVBAR (Menu Topo)
+   ======================================== */
+
+.top-menu {
+  background: linear-gradient(135deg, #388E3C 0%, #2E7D32 100%);
+  padding: 15px 0; /* Ajuste o padding vertical */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.top-menu nav {
+  display: flex;
+  justify-content: center; /* Centraliza os botões horizontalmente */
+  flex-wrap: wrap; /* Permite quebra de linha em telas menores */
+  max-width: 1200px; /* Limita a largura do menu */
+  margin: 0 auto; /* Centraliza o nav container */
+}
+
+.menu-btn {
+  margin: 5px 8px; /* Margem para espaçamento entre os botões */
+  padding: 10px 16px;
+  background: linear-gradient(135deg, #FFF176 0%, #FFEB3B 100%);
+  color: #333;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+  display: inline-block;
+}
+
+.menu-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(255, 235, 59, 0.4);
+  background: linear-gradient(135deg, #FFEB3B 0%, #FFC107 100%);
+}
+
+/* ========================================
+   ESTILOS DO CONTEÚDO PRINCIPAL
+   ======================================== */
+
+.container {
+  flex: 1;
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+#receita-titulo {
+  color: white;
+  text-align: center;
+  font-size: 2.5em;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.comentarios-section {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.comentarios-section h2 {
+  color: #333;
+  font-size: 1.8em;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #4CAF50;
+}
+
+/* Lista de Comentários */
+.comentarios-lista {
+  min-height: 100px;
+  margin-bottom: 30px;
+}
+
+.aviso-comentarios {
+  text-align: center;
+  color: #666;
+  padding: 20px;
+  border: 1px dashed #ccc;
+  border-radius: 10px;
+}
+
+/* Estilo para um comentário individual (se houver) */
+.comentario-item {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  border-left: 5px solid #4CAF50;
+}
+
+.comentario-item strong {
+  display: block;
+  font-size: 1.1em;
+  color: #388E3C;
+  margin-bottom: 5px;
+}
+
+.comentario-item p {
+  color: #555;
+  line-height: 1.4;
+}
+
+/* Adicionar Comentário Form */
+.adicionar-comentario h3 {
+  font-size: 1.5em;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.adicionar-comentario textarea,
+.adicionar-comentario input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  font-size: 16px;
+  resize: vertical;
+  transition: border-color 0.3s ease;
+}
+
+.adicionar-comentario textarea:focus,
+.adicionar-comentario input[type="text"]:focus {
+  outline: none;
+  border-color: #4CAF50;
+  box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.1);
+}
+
+.adicionar-comentario button {
+  background: linear-gradient(135deg, #2196F3 0%, #1976D2 100%);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1.1em;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(33, 150, 243, 0.3);
+  width: 100%;
+}
+
+.adicionar-comentario button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(33, 150, 243, 0.4);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .container {
+    padding: 20px 15px;
+  }
+  
+  #receita-titulo {
+    font-size: 2em;
+  }
+  
+  .comentarios-section {
+    padding: 20px;
+  }
+  
+  .top-menu nav {
+    justify-content: center;
+  }
+
+  .menu-btn {
+    margin: 5px 4px;
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .top-menu {
+    padding: 10px 0;
+  }
+  
+  .menu-btn {
+    width: 100%;
+    text-align: center;
+    margin: 5px 0;
+  }
+  
+  .comentarios-section h2 {
+    font-size: 1.5em;
+  }
+}

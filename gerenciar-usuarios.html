@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nutrilab - Gerenciar Usuários</title>
+  <link rel="stylesheet" href="gerenciar-usuarios.css" />
+</head>
+<body>
+
+  <!-- Modal de Senha (aparece ao carregar a página) -->
+  <div id="modal-senha" class="modal-senha">
+    <div class="modal-senha-content">
+      <h3>🔒 Acesso Restrito</h3>
+      <p>Digite a senha para acessar esta página:</p>
+      <form id="form-senha">
+        <div class="form-group">
+          <input type="password" id="input-senha" placeholder="Digite a senha" required autofocus>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn-senha">Entrar</button>
+        </div>
+      </form>
+      <p id="erro-senha" class="erro-senha hidden">❌ Senha incorreta! Tente novamente.</p>
+    </div>
+  </div>
+
+  <div id="overlay-senha" class="overlay-senha"></div>
+
+  <div id="conteudo-pagina" class="conteudo-bloqueado">
+    <header class="top-menu">
+      <nav>
+        <a href="inicial.html" class="menu-btn">Inicial</a>
+        <a href="principal.html" class="menu-btn">Principal</a>
+        <a href="receitas.html" class="menu-btn">Receitas</a>
+        <a href="adicionar-receita.html" class="menu-btn">Adicionar Receita</a>
+        <a href="cadastrousu.html" class="menu-btn">Cadastro</a>
+        <a href="login.html" class="menu-btn">Login</a>
+        <a href="gerenciar-usuarios.html" class="menu-btn">Usuários</a>
+        <a href="receita-detalhada.html" class="menu-btn">Detalhadas</a>
+        <a href="chat.html" class="menu-btn">Chat</a>
+      </nav>
+    </header>
+
+    <main class="main">
+      <h1>Gerenciar Usuários</h1>
+
+      <div class="usuarios-container">
+        <div class="usuarios-header">
+          <h2>Usuários Cadastrados</h2>
+          <button id="btn-atualizar" class="btn-atualizar">Atualizar Lista</button>
+        </div>
+
+        <div id="usuarios-lista" class="usuarios-lista">
+          <!-- Lista de usuários será carregada aqui -->
+        </div>
+
+        <div id="loading" class="loading hidden">
+          <p>Carregando usuários...</p>
+        </div>
+
+        <div id="sem-usuarios" class="sem-usuarios hidden">
+          <p>Nenhum usuário cadastrado ainda.</p>
+          <p>Os usuários aparecerão aqui após se cadastrarem no sistema.</p>
+        </div>
+      </div>
+    </main>
+
+    <!-- Modal de Edição -->
+    <div id="modal-edicao" class="modal hidden">
+      <div class="modal-content">
+        <h3>Editar Usuário</h3>
+        <form id="form-edicao">
+          <div class="form-group">
+            <label for="edit-nome">Nome:</label>
+            <input type="text" id="edit-nome" name="nome" required>
+          </div>
+          <div class="form-group">
+            <label for="edit-email">Email:</label>
+            <input type="email" id="edit-email" name="email" required>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn-salvar">Salvar</button>
+            <button type="button" id="btn-cancelar" class="btn-cancelar">Cancelar</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Modal de Confirmação de Exclusão -->
+    <div id="modal-exclusao" class="modal hidden">
+      <div class="modal-content">
+        <h3>Confirmar Exclusão</h3>
+        <p>Tem certeza que deseja excluir o usuário <strong id="nome-usuario-exclusao"></strong>?</p>
+        <p class="aviso">Esta ação não pode ser desfeita.</p>
+        <div class="form-actions">
+          <button id="btn-confirmar-exclusao" class="btn-excluir">Excluir</button>
+          <button id="btn-cancelar-exclusao" class="btn-cancelar">Cancelar</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="overlay" class="overlay hidden"></div>
+
+    <div id="mensagem" class="mensagem hidden"></div>
+
+    <footer class="footer">
+      <p class="subtitle">Qualquer dúvida entre em nossas redes sociais</p>
+      <div class="social-icons">
+        <a href="https://facebook.com" target="_blank">
+          <img src="./assets/facebook.png" alt="Facebook" />
+        </a>
+        <a href="https://instagram.com" target="_blank">
+          <img src="./assets/instagram.png" alt="Instagram" />
+        </a>
+        <a href="https://wa.me/5521999999999" target="_blank">
+          <img src="./assets/whatsapp.png" alt="WhatsApp" />
+        </a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="gerenciar-usuarios.js"></script>
+</body>
+</html>

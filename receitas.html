@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Receitas - Nutrilab</title>
+  <link rel="stylesheet" href="style.css">
+</head>   
+<body>
+  <header class="top-menu">
+    <nav>
+      <a href="inicial.html" class="menu-btn">Inicial</a>
+      <a href="principal.html" class="menu-btn">Principal</a>
+      <a href="receitas.html" class="menu-btn">Receitas</a>
+      <a href="adicionar-receita.html" class="menu-btn">Adicionar Receita</a>
+      <a href="cadastrousu.html" class="menu-btn">Cadastro</a>
+      <a href="login.html" class="menu-btn">Login</a>
+      <a href="gerenciar-usuarios.html" class="menu-btn">Usuários</a>
+      <a href="receita-detalhada.html" class="menu-btn">Detalhadas</a>
+      <a href="chat.html" class="menu-btn">Chat</a>
+    </nav>
+  </header>
+
+  <main class="main">
+    <h1>Receitas do Nutrilab</h1>
+    
+    <div class="filtros">
+      <div class="filtro-grupo">
+        <label for="filtro-avaliacao">Filtrar por avaliação:</label>
+        <select id="filtro-avaliacao">
+          <option value="todas">Todas as receitas</option>
+          <option value="5">5 estrelas</option>
+          <option value="4">4+ estrelas</option>
+          <option value="3">3+ estrelas</option>
+          <option value="2">2+ estrelas</option>
+          <option value="1">1+ estrelas</option>
+        </select>
+      </div>
+      
+      <div class="filtro-grupo">
+        <label for="filtro-categoria">Filtrar por categoria:</label>
+        <select id="filtro-categoria">
+          <option value="todas">Todas as categorias</option>
+          <option value="proteina">Proteína</option>
+          <option value="carbo">Carboidrato</option>
+          <option value="gordura">Gordura</option>
+          <option value="vegetais">Vegetais</option>
+          <option value="frutas">Frutas</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="receitas" id="receitas-container"></div>
+  </main>
+
+  <div id="detalhe-receita" class="detalhe-box hidden">
+    <h3 id="receita-titulo"></h3>
+    <img id="receita-imagem" src="" alt="" class="receita-imagem-detalhe">
+    
+    <div class="avaliacao-receita">
+      <h4>Avalie esta receita:</h4>
+      <div class="estrelas-avaliacao">
+        <span class="estrela" data-valor="1">★</span>
+        <span class="estrela" data-valor="2">★</span>
+        <span class="estrela" data-valor="3">★</span>
+        <span class="estrela" data-valor="4">★</span>
+        <span class="estrela" data-valor="5">★</span>
+      </div>
+      <button id="btn-avaliar" class="btn-avaliar">Enviar Avaliação</button>
+      <div class="media-avaliacao">
+        <span id="media-estrelas">Média: 0.0 ★</span>
+        <span id="total-avaliacoes">(0 avaliações)</span>
+      </div>
+    </div>
+    
+    <p><strong>Ingredientes:</strong></p>
+    <ul id="receita-ingredientes"></ul>
+    <p><strong>Modo de Preparo:</strong></p>
+    <p id="receita-preparo"></p>
+    
+    <button onclick="fecharDetalhe()" class="btn-fechar">Fechar</button>
+  </div>
+
+  <div id="overlay" class="overlay hidden"></div>
+
+  <footer class="footer">
+    <p class="subtitle">Qualquer dúvida entre em nossas redes sociais</p>
+    <div class="social-icons">
+      <a href="https://facebook.com" target="_blank">
+        <img src="./assets/facebook.png" alt="Facebook" />
+      </a>
+      <a href="https://instagram.com" target="_blank">
+        <img src="./assets/instagram.png" alt="Instagram" />
+      </a>
+      <a href="https://wa.me/5521999999999" target="_blank">
+        <img src="./assets/whatsapp.png" alt="WhatsApp" />
+      </a>
+    </div>
+  </footer>
+
+  <script src="receitas.js"></script>
+</body>
+</html>
+
